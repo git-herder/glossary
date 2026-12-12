@@ -16,8 +16,6 @@ Bitbucket.
 релизами и артефактами, иногда — эксплуатацию и наблюдаемость. Конкретный набор
 возможностей зависит от продукта и конфигурации организации.
 
-Scope: `product`.
-
 ## Синонимы
 
 - VCS-хостинг (Version Control System hosting) — допустимо, если из контекста
@@ -54,8 +52,9 @@ GitLab, GitFlic, Bitbucket.
 ## Чем не является
 
 - Не self-hosted runner или отдельный registry артефактов без контекста платформы.
-- Не [замысел продукта](product-intent.md), не [Capability](capability.md) и не
-  прикладной код в `application/`.
+- Не [замысел продукта](../../playbook/glossary/terms/product-intent.md), не
+  [Capability](../../playbook/glossary/terms/capability.md) и не прикладной код в
+  `application/`.
 
 ## Примеры
 
